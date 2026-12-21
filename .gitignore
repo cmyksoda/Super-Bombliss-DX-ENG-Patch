@@ -1,0 +1,5 @@
+project-notes/
+project-data/
+*.gbc
+*.sav
+__pycache__/
